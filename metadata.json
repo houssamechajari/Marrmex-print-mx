@@ -1,0 +1,8 @@
+{
+  "name": "MARRMEX PRINT MX",
+  "description": "Productos personalizados por sublimación en Heroica Ciudad de Huajuapan de León, Oaxaca. Tazas, gorras y playeras desde $80 MXN con pedidos directos por WhatsApp y envíos a Oaxaca, Puebla y todo México.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
